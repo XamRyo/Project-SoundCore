@@ -1,0 +1,37 @@
+services:
+  web:
+    build: .
+    container_name: coresound-web
+    ports:
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8080}:80"
+    environment:
+      DB_HOST: db
+      DB_NAME: ${MYSQL_DATABASE:?Copia .env.example a .env y configura MYSQL_DATABASE}
+      DB_USER: ${MYSQL_USER:?Configura MYSQL_USER en .env}
+      DB_PASS: ${MYSQL_PASSWORD:?Configura MYSQL_PASSWORD en .env}
+      APP_HTTPS: ${APP_HTTPS:-0}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.4
+    container_name: coresound-db
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Configura MYSQL_ROOT_PASSWORD en .env}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:?Configura MYSQL_DATABASE en .env}
+      MYSQL_USER: ${MYSQL_USER:?Configura MYSQL_USER en .env}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Configura MYSQL_PASSWORD en .env}
+    volumes:
+      - coresound-data:/var/lib/mysql
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/001-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  coresound-data:

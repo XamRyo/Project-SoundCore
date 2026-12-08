@@ -1,0 +1,5 @@
+# Copia los valores como variables de entorno en Apache; nunca publiques contraseñas.
+DB_HOST=127.0.0.1
+DB_NAME=coresound
+DB_USER=coresound_app
+DB_PASS=PEGA_AQUI_UN_SECRETO_LARGO_Y_UNICO

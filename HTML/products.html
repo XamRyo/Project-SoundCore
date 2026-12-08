@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Metadatos de codificación, adaptación móvil, título y estilos. -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CoreSound - Products</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body class="store-page products-page">
+    <!-- Cabecera superior con la identidad de la tienda. -->
+    <header class="top-header">
+        <div class="header-left">CoreSound -<br>UX GUI -</div>
+        <div class="header-center">[ Core 2000s ]</div>
+        <div class="header-right">- Powered By<br>- CoreSound</div>
+    </header>
+
+    <!-- Menú principal con enlaces a las secciones de la tienda. -->
+    <nav class="main-navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="brand">
+                <a href="index.html" aria-label="CoreSound home">
+                    <img src="../ImagesWeb/logo.png" alt="CoreSound" class="brand-logo-img">
+                </a>
+            </div>
+            <div class="vertical-divider" aria-hidden="true"></div>
+            <ul class="nav-links">     <li><a href="../PHP/account.php">[ User ]</a></li>     <li><a href="products.html">[ Products ]</a></li>     <li><a href="gallery.html">[ Shop ]</a></li>     <li><a href="login.html">[ Sign Up / Login ]</a></li> </ul>
+        </div>
+    </nav>
+
+    <!-- Título y descripción del catálogo. -->
+    <main class="catalog-page">
+        <header class="page-heading">
+            <p class="eyebrow">CORESOUND // STORE</p>
+            <h1>Products</h1>
+            <p>Professional audio equipment for studios, stages and creators.</p>
+        </header>
+
+        <!-- Rejilla de tarjetas con imagen, descripción y precio. -->
+        <section class="catalog-grid" aria-label="Product list">
+            <article class="catalog-card">
+                <a class="catalog-image" href="product-description.html">
+                    <img src="../ImagesWeb/producto1.png" alt="Example CoreSound audio product">
+                </a>
+                <div class="catalog-info">
+                    <p class="eyebrow">ZERO SERIES</p>
+                    <h2>Studio Reference</h2>
+                    <p>Clear, balanced sound for everyday listening and studio work.</p>
+                    <div class="catalog-bottom">
+                        <span>€129.00</span>
+                        <a class="store-button" href="product-description.html">View details</a>
+                        <button class="store-button" type="button" data-add-to-cart data-product-id="1" data-product-name="Studio Reference" data-product-price="129" data-product-image="../ImagesWeb/producto1.png">Add to cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="catalog-card">
+                <a class="catalog-image" href="product-description.html">
+                    <img src="../ImagesWeb/producto1.png" alt="Example CoreSound audio product">
+                </a>
+                <div class="catalog-info">
+                    <p class="eyebrow">XEON SERIES</p>
+                    <h2>Monitor One</h2>
+                    <p>Comfortable monitoring with a focused, detailed response.</p>
+                    <div class="catalog-bottom">
+                        <span>€189.00</span>
+                        <a class="store-button" href="product-description.html">View details</a>
+                        <button class="store-button" type="button" data-add-to-cart data-product-id="2" data-product-name="Monitor One" data-product-price="189" data-product-image="../ImagesWeb/producto1.png">Add to cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="catalog-card">
+                <a class="catalog-image" href="product-description.html">
+                    <img src="../ImagesWeb/producto1.png" alt="Example CoreSound audio product">
+                </a>
+                <div class="catalog-info">
+                    <p class="eyebrow">MIX &amp; AIR</p>
+                    <h2>Creator System</h2>
+                    <p>A practical audio setup for home recording and creative work.</p>
+                    <div class="catalog-bottom">
+                        <span>€249.00</span>
+                        <a class="store-button" href="product-description.html">View details</a>
+                        <button class="store-button" type="button" data-add-to-cart data-product-id="3" data-product-name="Creator System" data-product-price="249" data-product-image="../ImagesWeb/producto1.png">Add to cart</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+    <!-- Pie de página compartido con datos de contacto y redes sociales. -->
+    <footer class="site-footer" aria-label="Contacto y redes sociales">
+    <div class="footer-content"> <!-- Contenido del pie de página -->
+        <h2>CoreSound-</h2>
+
+        <div class="footer-contact"> <!-- Seccion de contacto al final de la página -->
+            <section>
+                <h3>Redes sociales</h3>
+                <span>@CoreSoundes</span>
+            </section>
+            <section> 
+                <h3>Correo electrónico</h3>
+                <a href="mailto:CSMarket@coresound.es">CSMarket@coresound<wbr>.es</a>
+            </section>
+            <section>
+                <h3>Teléfono</h3>
+                <a href="tel:+34123456789">123 456 789</a>
+            </section>
+        </div>
+
+        <div class="footer-divider" aria-hidden="true"></div> <!-- Linea divisoria entre la seccion de contacto y las redes sociales -->
+
+        <div class="footer-social-links"> <!-- Seccion de enlaces a redes sociales -->
+            <span class="social-icon" aria-hidden="true"> <!-- Icono de Twitter -->
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9S14.4 18.5 12 21M12 3C9.6 5.5 8.4 8.5 8.4 12s1.2 6.5 3.6 9"></path></svg>
+            </span>
+            <span class="social-icon" aria-hidden="true"> <!-- Icono de Instagram -->
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"></rect><circle cx="12" cy="12" r="3.5"></circle><circle cx="17.5" cy="6.8" r="1"></circle></svg>
+            </span>
+        </div>
+    </div>
+</footer>
+    <script src="../JS/app.js" defer></script>
+    <script src="../JS/cart.js" defer></script>
+</body>
+</html>

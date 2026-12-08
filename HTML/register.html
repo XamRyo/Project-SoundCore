@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Metadatos de codificación, adaptación móvil, título y estilos. -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CoreSound - Create account</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body class="store-page account-page register-page">
+    <!-- Cabecera superior con la identidad de la tienda. -->
+    <header class="top-header">
+        <div class="header-left">CoreSound -<br>UX GUI -</div>
+        <div class="header-center">[ Core 2000s ]</div>
+        <div class="header-right">- Powered By<br>- CoreSound</div>
+    </header>
+
+    <!-- Menú principal con enlaces a las secciones de la tienda. -->
+    <nav class="main-navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="brand">
+                <a href="index.html" aria-label="CoreSound home">
+                    <img src="../ImagesWeb/logo.png" alt="CoreSound" class="brand-logo-img">
+                </a>
+            </div>
+            <div class="vertical-divider" aria-hidden="true"></div>
+            <ul class="nav-links">     <li><a href="../PHP/account.php">[ User ]</a></li>     <li><a href="products.html">[ Products ]</a></li>     <li><a href="gallery.html">[ Shop ]</a></li>     <li><a href="login.html">[ Sign Up / Login ]</a></li> </ul>
+        </div>
+    </nav>
+
+    <!-- Formulario para crear una cuenta de usuario. -->
+    <main class="account-content">
+        <section class="account-card" aria-labelledby="register-title">
+            <p class="eyebrow">JOIN CORESOUND</p>
+            <h1 id="register-title">Create account</h1>
+            <p class="account-intro">Create an account to keep your store details together.</p>
+
+            <!-- Datos personales, aceptación de condiciones y envío. -->
+            <form action="../PHP/auth/register.php" method="post" data-csrf>
+                <input type="hidden" name="csrf_token" value="">
+                <label for="full-name">Full name</label>
+                <input id="full-name" name="name" type="text" autocomplete="name" required>
+                <label for="register-email">Email address</label>
+                <input id="register-email" name="email" type="email" autocomplete="email" required>
+                <label for="register-password">Password</label>
+                <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="12" required>
+                <label class="check-row">
+                    <input name="terms" type="checkbox" required>
+                    <span>I agree to the terms and privacy policy.</span>
+                </label>
+                <button class="store-button" type="submit">Create account</button>
+            </form>
+
+            <!-- Enlace al inicio de sesión y aviso de demostración. -->
+            <p class="account-switch">Already have an account? <a href="login.html">Log in</a></p>
+            <p class="form-note">El registro requiere que el sitio esté ejecutándose con Apache, PHP y MySQL.</p>
+        </section>
+    </main>
+    <!-- Pie de página compartido con datos de contacto y redes sociales. -->
+    <footer class="site-footer" aria-label="Contacto y redes sociales">
+    <div class="footer-content"> <!-- Contenido del pie de página -->
+        <h2>CoreSound-</h2>
+
+        <div class="footer-contact"> <!-- Seccion de contacto al final de la página -->
+            <section>
+                <h3>Redes sociales</h3>
+                <span>@CoreSoundes</span>
+            </section>
+            <section> 
+                <h3>Correo electrónico</h3>
+                <a href="mailto:CSMarket@coresound.es">CSMarket@coresound<wbr>.es</a>
+            </section>
+            <section>
+                <h3>Teléfono</h3>
+                <a href="tel:+34123456789">123 456 789</a>
+            </section>
+        </div>
+
+        <div class="footer-divider" aria-hidden="true"></div> <!-- Linea divisoria entre la seccion de contacto y las redes sociales -->
+
+        <div class="footer-social-links"> <!-- Seccion de enlaces a redes sociales -->
+            <span class="social-icon" aria-hidden="true"> <!-- Icono de Twitter -->
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9S14.4 18.5 12 21M12 3C9.6 5.5 8.4 8.5 8.4 12s1.2 6.5 3.6 9"></path></svg>
+            </span>
+            <span class="social-icon" aria-hidden="true"> <!-- Icono de Instagram -->
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"></rect><circle cx="12" cy="12" r="3.5"></circle><circle cx="17.5" cy="6.8" r="1"></circle></svg>
+            </span>
+        </div>
+    </div>
+</footer>
+    <script src="../JS/app.js" defer></script>
+    <script src="../JS/cart.js" defer></script>
+</body>
+</html>

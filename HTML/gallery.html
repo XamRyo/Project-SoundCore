@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Metadatos de codificación, adaptación móvil, título y estilos. -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CoreSound - Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body class="store-page gallery-page">
+    <!-- Cabecera superior con la identidad de la tienda. -->
+    <header class="top-header">
+        <div class="header-left">CoreSound -<br>UX GUI -</div>
+        <div class="header-center">[ Core 2000s ]</div>
+        <div class="header-right">- Powered By<br>- CoreSound</div>
+    </header>
+
+    <!-- Menú principal con enlaces a las secciones de la tienda. -->
+    <nav class="main-navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="brand">
+                <a href="index.html" aria-label="CoreSound home">
+                    <img src="../ImagesWeb/logo.png" alt="CoreSound" class="brand-logo-img">
+                </a>
+            </div>
+            <div class="vertical-divider" aria-hidden="true"></div>
+            <ul class="nav-links">     <li><a href="../PHP/account.php">[ User ]</a></li>     <li><a href="products.html">[ Products ]</a></li>     <li><a href="gallery.html">[ Shop ]</a></li>     <li><a href="login.html">[ Sign Up / Login ]</a></li> </ul>
+        </div>
+    </nav>
+
+    <!-- Presentación de la galería del producto. -->
+    <main class="gallery-content">
+        <header class="page-heading">
+            <p class="eyebrow">CORESOUND // VISUAL ARCHIVE</p>
+            <h1>Product Gallery</h1>
+            <p>Explore the product from different views. Example images are reused until product-specific images are available.</p>
+        </header>
+
+        <!-- Vistas del producto reutilizando la imagen de ejemplo disponible. -->
+        <section class="gallery-grid" aria-label="Studio Reference image gallery">
+            <figure>
+                <img src="../ImagesWeb/producto1.png" alt="Studio Reference example product, front view">
+                <figcaption>01 / Front view</figcaption>
+            </figure>
+            <figure>
+                <img src="../ImagesWeb/producto1.png" alt="Studio Reference example product, detail view">
+                <figcaption>02 / Detail</figcaption>
+            </figure>
+            <figure>
+                <img src="../ImagesWeb/producto1.png" alt="Studio Reference example product, side view">
+                <figcaption>03 / Side view</figcaption>
+            </figure>
+            <figure>
+                <img src="../ImagesWeb/producto1.png" alt="Studio Reference example product, studio view">
+                <figcaption>04 / In the studio</figcaption>
+            </figure>
+        </section>
+        <a class="text-link" href="product-description.html">Back to product details →</a>
+    </main>
+    <!-- Pie de página compartido con datos de contacto y redes sociales. -->
+    <footer class="site-footer" aria-label="Contacto y redes sociales">
+    <div class="footer-content"> <!-- Contenido del pie de página -->
+        <h2>CoreSound-</h2>
+
+        <div class="footer-contact"> <!-- Seccion de contacto al final de la página -->
+            <section>
+                <h3>Redes sociales</h3>
+                <span>@CoreSoundes</span>
+            </section>
+            <section> 
+                <h3>Correo electrónico</h3>
+                <a href="mailto:CSMarket@coresound.es">CSMarket@coresound<wbr>.es</a>
+            </section>
+            <section>
+                <h3>Teléfono</h3>
+                <a href="tel:+34123456789">123 456 789</a>
+            </section>
+        </div>
+
+        <div class="footer-divider" aria-hidden="true"></div> <!-- Linea divisoria entre la seccion de contacto y las redes sociales -->
+
+        <div class="footer-social-links"> <!-- Seccion de enlaces a redes sociales -->
+            <span class="social-icon" aria-hidden="true"> <!-- Icono de Twitter -->
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9S14.4 18.5 12 21M12 3C9.6 5.5 8.4 8.5 8.4 12s1.2 6.5 3.6 9"></path></svg>
+            </span>
+            <span class="social-icon" aria-hidden="true"> <!-- Icono de Instagram -->
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"></rect><circle cx="12" cy="12" r="3.5"></circle><circle cx="17.5" cy="6.8" r="1"></circle></svg>
+            </span>
+        </div>
+    </div>
+</footer>
+    <script src="../JS/app.js" defer></script>
+    <script src="../JS/cart.js" defer></script>
+</body>
+</html>
